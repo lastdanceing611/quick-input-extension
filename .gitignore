@@ -1,0 +1,7 @@
+# 系统垃圾
+Thumbs.db
+.DS_Store
+desktop.ini
+# 编辑器
+.vscode/
+*.log
