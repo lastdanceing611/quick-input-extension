@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" 
+      content="script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline';">
+<title>快捷输入设置</title>
+<link rel="stylesheet" href="manage.css"> 
+</head>
+<body>
+  <div id="sauce">
+    <h1>快捷输入设置</h1>
+    
+    <div class="editor-area">
+      <div class="editor-wrapper">
+        <div id="editor" contenteditable></div>
+        <label id="placeholder">在此输入内容</label>
+        <button id="clear-btn">×</button>
+      </div>
+      <button id="add-btn">
+        <svg xmlns="http://www.w3.org/2000/svg"  width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
+        </svg>
+        添加新内容 
+      </button>
+    </div>
+ 
+    <div class="content-list">
+      <ul id="list-container"></ul>
+    </div>
+  </div>
+  <script src="manage.js"  type="module"></script>
+</body>
+</html>

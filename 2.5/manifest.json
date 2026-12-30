@@ -1,0 +1,30 @@
+{
+   "action": {
+      "default_icon": {
+         "16": "icons/icon16.png",
+         "32": "icons/icon32.png",
+         "48": "icons/icon48.png"
+      }
+   },
+   "background": {
+      "service_worker": "background.js",
+      "type": "classic"
+   },
+   "author": "dapeng",
+   "description": "在网页输入框右键选择快捷输入自定义文本",
+   "icons": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArX60o7PfVUOE2ZuUrE4vTQUIorxOGeQ83re7XsaZbjAxJk+ETSQRk3bcZDmM1acCM5LdbSP0gX/BWLNqfdK2aEYXmLaXgDbqF5vIw7Ozh2YeX0OfSLD5qfXjmzXZENsyjlKQh6jHge5T/XxgHJxv5HzcrWEPVnvklk7ALn4L/xeV353hWWbjt6xAogLZ+rDt5OVp2p0JHupIcps8pUj6qzCl/PWrwxCbsMmKG2qo6+06yla6sJnoDzRR2EvUIKFnj0v5lklIElV3jpsP3TUmLt0O97j4VMnMSlhlQeWVWcmd9A5FC/CvNmIsfCTzU4hna0f6ZAqzKZnlw9Xli4XCiQIDAQAB",
+   "manifest_version": 3,
+   "name": "右键快捷输入2.5",
+   "options_ui": {
+      "open_in_tab": true,
+      "page": "manage.html"
+   },
+   "permissions": [ "contextMenus", "scripting", "activeTab", "storage" ],
+   "update_url": "https://edge.microsoft.com/extensionwebstorebase/v1/crx",
+   "version": "2.5"
+}
